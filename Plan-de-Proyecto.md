@@ -20,4 +20,4 @@
 **Tech Lead:** Santiago Alcérreca De La Viña
 
 ## Diagrama de Gantt con las actividades del Proyecto
-![Diagrama de Gantt](https://ibb.co/0m3vbwG)
+![Diagrama de Gantt](https://ibb.co/TkNCwJ6)
