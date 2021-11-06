@@ -17,4 +17,4 @@ Los Súper Califragilisticos Espiralidosos
 
 ## Firmas de Compromiso
 
-INSERTAR IMG
+![Firma 1](https://i.ibb.co/z8BLXW0/firmas.png)
