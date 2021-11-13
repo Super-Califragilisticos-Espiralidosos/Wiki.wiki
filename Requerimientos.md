@@ -25,7 +25,7 @@ Criterio de aceptación:
 
 ### Primer Wireframe
 
-![](https://drive.google.com/file/d/1IrdZNa7wNKDsGk1XhRXyS0pkbCTHmcjL/view?usp=sharing)
+![FirstWireframe](https://i.ibb.co/yhBDyNj/Screen-Shot-2021-11-12-at-5-47-53-PM.png)
 
 ### Segundo Wireframe
 
