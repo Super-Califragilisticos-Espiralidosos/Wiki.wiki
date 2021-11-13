@@ -6,7 +6,7 @@
 
 Criterio de aceptación:
 
-* Dado que quiero saber como es el lugar cuando vea la lista, entonces deberá haber una imagen de tamaño razonable.ç
+* Dado que quiero saber como es el lugar cuando vea la lista, entonces deberá haber una imagen de tamaño razonable.
 * Dado que quiero saber cuando puede visitarse el lugar cuando vea la lista, entonces deberá mostrarse el horario.
 * Dado que quiero saber si el lugar es un museo, parque o lugar histórico cuando vea la lista, entonces deberá mostrar qué tipo de lugar es.
 
