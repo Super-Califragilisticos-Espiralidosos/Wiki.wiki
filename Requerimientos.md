@@ -25,7 +25,7 @@ Criterio de aceptación:
 
 ### Primer Wireframe
 
-
+![](https://drive.google.com/file/d/1IrdZNa7wNKDsGk1XhRXyS0pkbCTHmcjL/view?usp=sharing)
 
 ### Segundo Wireframe
 
