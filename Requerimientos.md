@@ -29,4 +29,4 @@ Criterio de aceptación:
 
 ### Segundo Wireframe
 
-“C
+![](https://ibb.co/2kKBPPr)
