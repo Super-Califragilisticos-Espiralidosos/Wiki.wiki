@@ -29,4 +29,4 @@ Criterio de aceptación:
 
 ### Segundo Wireframe
 
-![SWireframe](https://ibb.co/2kKBPPr/SWireframe.png)
+![SecondWireframe](https://i.ibb.co/DRKnkkF/Screen-Shot-2021-11-12-at-5-48-12-PM.png)
