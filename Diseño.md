@@ -22,5 +22,5 @@
 
 ### Get Business By Id
 
-[diagram4](https://i.ibb.co/41TwYRt/base-Secuencia-drawio-3.png)
+![diagram4](https://i.ibb.co/41TwYRt/base-Secuencia-drawio-3.png)
 
